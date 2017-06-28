@@ -1,6 +1,6 @@
-#ElumiPi manual
+# ElumiPi manual
 
-##Introduction
-The ElumiPi procject 
+## Introduction
+The ElumiPi project is an initiative to provide virtual classroom infrastructure and content.
 
-##Details
+## Details
