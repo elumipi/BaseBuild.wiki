@@ -5,5 +5,3 @@ The ElumiPi project is an initiative to provide virtual classroom infrastructure
 
 ## Details
 The project at the moment is based on the RaspberryPi platform.
-
-> (c) DEAN
